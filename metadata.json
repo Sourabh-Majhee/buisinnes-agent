@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Agent Chat",
+  "description": "A chat application that integrates with an n8n workflow, allowing users to interact with a Gemini-powered AI agent to perform tasks like managing calendars and sending emails."
+}
